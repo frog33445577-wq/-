@@ -1,0 +1,15 @@
+{
+    "telegram_token": "8333930983:AAGbFnQqzHRZhjPTY0aW4FqlL15nU0j68Rs",
+    "channels": [
+      {
+        "name": "Наш новостной канал",
+        "id": "-1003225454341",
+        "link": "https://t.me/+bZzzQqhhg4k1Njli"
+      },
+      {
+        "name": "Закрытый клуб",
+        "id": "-1003282493153",
+        "link": "https://t.me/+Bw5IhhOJwAU1Zjli"
+      }
+    ]
+}
